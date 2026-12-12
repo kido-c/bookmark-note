@@ -17,7 +17,7 @@
     "encrypt": "^0.0.1",
     "jsonwebtoken": "^9.0.2",
     "mysql2": "^3.10.1",
-    "next": "15.5.15",
+    "next": "15.5.29",
     "react": "^18",
     "react-dom": "^18",
     "react-hook-form": "^7.52.0"
